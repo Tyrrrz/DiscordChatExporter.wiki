@@ -1,4 +1,4 @@
-Credits to [@RenanYudi](https://github.com/RenanYudi)
+Credits to [@RenanYudi](https://github.com/RenanYudi). For more info check out the discussion [here](https://github.com/Tyrrrz/DiscordChatExporter/issues/75).
 
 You can use DiscordChatExporter with CLI and Mono. It isn't that user friendly, but it works.
 
