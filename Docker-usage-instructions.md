@@ -1,11 +1,11 @@
 The GUI version doesn't work on non-Windows OS.
 
 **Installing Docker CE**
-* [Debian](https://github.com/RenanYudi/DiscordChatExporter/wiki/Docker-usage-instructions#debian)
-* [Ubuntu](https://github.com/RenanYudi/DiscordChatExporter/wiki/Docker-usage-instructions#ubuntu)
-* [macOS](https://github.com/RenanYudi/DiscordChatExporter/wiki/Docker-usage-instructions#macos)
+* [Debian](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#debian)
+* [Ubuntu](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#ubuntu)
+* [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#macos)
 
-**[Using DiscordChatExporter](https://github.com/RenanYudi/DiscordChatExporter/wiki/Docker-usage-instructions#using-discordchatexporter-with-docker)**
+**[Using DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#using-discordchatexporter-with-docker)**
 
 # Installing Docker CE
 ## [Debian](https://docs.docker.com/install/linux/docker-ce/debian/)
