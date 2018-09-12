@@ -1,1 +1,22 @@
-Welcome to the DiscordChatExporter wiki!
+Welcome to the DiscordChatExporter Wiki!
+
+## General Info
+
+* [How to get Token and Channel IDs](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
+
+## Non-Windows Guides
+
+* [How to install on macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions)
+* [How to install on Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions)
+  * [Debian](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#debian-9)
+  * [Ubuntu](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#ubuntu-18)
+* [How to install with Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)
+  * [Debian](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#debian)
+  * [Ubuntu](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#ubuntu)
+  * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions#macos)
+
+* [Schedule exports with Crontab](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-Exports-with-Mono-&-Crontab)
+
+## Download
+- [Stable releases](https://github.com/Tyrrrz/DiscordChatExporter/releases)
+- [Continuous integration](https://ci.appveyor.com/project/Tyrrrz/DiscordChatExporter)
