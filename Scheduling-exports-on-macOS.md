@@ -71,7 +71,7 @@ exit
  `<format>` with one of the available export formats.
 
 
-**6.** Run the Workflow (this may take a while to complete). If the export file was created, you're ready to save the Workflow at the Exporter exe's directory.
+**6.** Run the Workflow (this may take a while to complete). If the export file was created, you're ready to save the Workflow.
 
 ![](https://i.imgur.com/ogPrhNp.png)
 
