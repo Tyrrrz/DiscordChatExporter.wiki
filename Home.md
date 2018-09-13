@@ -22,3 +22,4 @@ Welcome to the DiscordChatExporter Wiki!
 ## Download
 - [Stable releases](https://github.com/Tyrrrz/DiscordChatExporter/releases)
 - [Continuous integration](https://ci.appveyor.com/project/Tyrrrz/DiscordChatExporter)
+- [Docker](https://hub.docker.com/r/tyrrrz/discordchatexporter) (only CLI version)
