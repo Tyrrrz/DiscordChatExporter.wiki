@@ -29,7 +29,7 @@ fi
 
 PATH=/Library/Frameworks/Mono.framework/Versions/Current/bin/:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 
-mono DiscordChatExporter.Cli.exe -t $TOKEN $ISBOTYES -c $CHANNEL -f $EXPORTFORMAT -o exporttmp
+mono DiscordChatExporter.Cli.exe export -t $TOKEN $ISBOTYES -c $CHANNEL -f $EXPORTFORMAT -o exporttmp
 CURRENTTIME=`date +"%Y-%m-%d-%H-%M-%S"`
 
 if [[ "$EXPORTFORMAT" == "PlainText" ]]; then
