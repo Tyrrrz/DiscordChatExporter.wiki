@@ -35,7 +35,7 @@ Download the latest DiscordChatExporter.CLI.zip [here](https://github.com/Tyrrrz
 # Automatic Install
 **First run only**
 
-Download the latest maclinux.command and DiscordChatExporter [here], and move it inside a folder. In Terminal:
+Download the latest maclinux.command and DiscordChatExporter [here], and move it into a folder. In Terminal:
 1. `cd` to its Directory
 2. Run `chmod +x maclinux.command` as root
 3. Run `./maclinux.command` as root
