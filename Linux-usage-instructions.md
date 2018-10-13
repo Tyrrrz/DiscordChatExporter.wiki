@@ -1,4 +1,4 @@
-## Manual Install
+## Manual Installation
 ### Installing Mono
 ### Debian 9
 
@@ -29,7 +29,7 @@ Replace `TOKEN` and `CHANNEL`, then execute this command to export:
 
     mono DiscordChatExporter.Cli.exe export -t TOKEN -c CHANNEL
 
-## Automatic Install
+## Automatic Installation
 **First run**
 
 Download and unzip the [latest tool](https://github.com/RenanYudi/DiscordChatExporter-Unix/releases/latest). In Terminal:
