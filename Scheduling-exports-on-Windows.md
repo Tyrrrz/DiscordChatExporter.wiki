@@ -80,3 +80,6 @@ Please notice your computer must be turned on so the exportation can occur.
 **5.** Click 'Finish'
 
 ![](https://i.imgur.com/LHgXp9Q.png)
+
+#
+Credits to [@RenanYudi](https://github.com/RenanYudi)
