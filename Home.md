@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="" src="https://i.imgur.com/IkrFoA0.png" height="120" />
+  <img src="https://i.imgur.com/IkrFoA0.png" height="120" />
 <br>
 <b>DiscordChatExporter</b> can be used to export message history from a Discord channel to a file.
 </p>
