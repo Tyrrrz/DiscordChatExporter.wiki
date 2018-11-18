@@ -70,3 +70,5 @@ Adding `PATH=/Library/Frameworks/Mono.framework/Versions/Current/bin/:/usr/local
 ***
 
 If the solution for your problem isn't here, please [open a new issue](https://github.com/Tyrrrz/DiscordChatExporter/issues/new).
+
+[Known bugs](https://github.com/Tyrrrz/DiscordChatExporter/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
