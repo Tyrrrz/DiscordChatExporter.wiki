@@ -14,7 +14,7 @@ You can find the instructions to run **DiscordChatExporter CLI** on [macOS here]
 Click on the <img src="https://i.imgur.com/LaKmL3o.png" height="17" /> button to switch to Bot Token.
 
 ### Access to the path 'C:\WINDOWS\system32\Settings.dat' is denied
-Please run DiscordChatExporter directly from the `.exe`, not through a shortcut.
+Please run `DiscordChatExporter.exe` directly, not through a shortcut.
 
 # CLI
 
