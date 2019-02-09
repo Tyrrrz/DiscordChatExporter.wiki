@@ -9,10 +9,6 @@ The steps to find Channel IDs are [here](https://github.com/Tyrrrz/DiscordChatEx
 ### How do I run this on Mac/Linux?
 You can find the instructions to run **DiscordChatExporter CLI** on [macOS here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions), and on [Linux here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions).
 
-# GUI
-### How can I use a Bot Token?
-Click on the <img src="https://i.imgur.com/LaKmL3o.png" height="17" /> button to switch to Bot Token.
-
 # CLI
 
 ### How do I use the CLI?
