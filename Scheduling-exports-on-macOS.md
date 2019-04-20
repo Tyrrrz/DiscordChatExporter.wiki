@@ -19,7 +19,7 @@ Make sure you already have DiscordChatExporter and Mono properly installed ([ins
 ![](https://i.imgur.com/AIv3iS6.png)
 
 **4.** Paste the following into the empty text box:
-```
+```bash
 # Info: https://github.com/Tyrrrz/DiscordChatExporter/wiki
 
 TOKEN=<token>
