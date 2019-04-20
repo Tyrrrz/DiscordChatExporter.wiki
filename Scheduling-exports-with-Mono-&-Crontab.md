@@ -8,7 +8,7 @@ You can use Cron on macOS, but [this method](https://github.com/Tyrrrz/DiscordCh
 
 **2.** Paste the following into the file:
 
-```
+```bash
 #!/bin/bash
 # Info: https://github.com/Tyrrrz/DiscordChatExporter/wiki
 
