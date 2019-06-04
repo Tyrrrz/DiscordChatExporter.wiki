@@ -47,6 +47,8 @@ DiscordChatExporter.Core.Exceptions.HttpErrorStatusCodeException: Error HTTP sta
 ```
 Make sure the token is correct. If it is a bot token, don't forget to use `-b`.
 
+<br/>
+
 ```
 Unhandled Exception:
 System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values.
@@ -58,6 +60,7 @@ The command should be like:
 
 `DiscordChatExporter.Cli.exe export -t <TOKEN> -c <CHANNEL>`
 
+<br/>
 
 ```
 Unhandled Exception:
@@ -69,8 +72,10 @@ Try running cert-sync.
 Ubuntu/Debian: `cert-sync /etc/ssl/certs/ca-certificates.crt`
 
 Red Hat: `cert-sync --user /etc/pki/tls/certs/ca-bundle.crt`
-
+<br/><br/>
 If it doesn't work, try mozroots: `mozroots --import --ask-remove`
+
+<br/>
 
 ```
 Unhandled Exception:
