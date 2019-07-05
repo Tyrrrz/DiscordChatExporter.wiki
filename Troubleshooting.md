@@ -13,7 +13,10 @@ You can find the instructions to run **DiscordChatExporter CLI** on [macOS here]
 You can find the instructions on how to schedule **DiscordChatExporter CLI** runs on [Windows here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows), on [macOS here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS), and on [Linux here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Mono-&-Crontab).
 
 ### It crashes/fails
-If you have **.NET Framework 4.6 or newer**, check the sections below. If your .NET is older, [please update](https://dotnet.microsoft.com/download/dotnet-framework).
+If you have **.NET Framework 4.6 or newer**, check the contents of this page. If your .NET is older, [please update](https://dotnet.microsoft.com/download/dotnet-framework).
+
+### System.OutOfMemoryException
+Try using date ranges or partitioning.
 
 # CLI
 
