@@ -21,3 +21,7 @@
    * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-Exports-with-Mono-&-Crontab)
 
 ## [Troubleshooting](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
+* [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
+* [System.OutOfMemoryException](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#systemoutofmemoryexception)
+* [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
+* [**Other issues**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
