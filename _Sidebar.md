@@ -8,6 +8,7 @@
     * [Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)
   * **Guides**
     * [How to get Token and Channel IDs](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
+    * [Exporting a chat with docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Exporting-a-chat-with-docker)
     * **Export Scheduling**
       * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows)
       * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS)
