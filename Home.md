@@ -20,6 +20,8 @@
    * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows)
    * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS)
    * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-Exports-with-Mono-&-Crontab)
+
+### User Guides
 * [Publishing Archives via GitHub Pages - Minimal Mistakes-Jekyll](https://didecentral.com/contributors-guide/discord-archive-howto/)
 
 ## [Troubleshooting](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
