@@ -12,6 +12,7 @@
       * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows)
       * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS)
       * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Mono-&-Crontab)
+    * **[Community Guides](https://github.com/Tyrrrz/DiscordChatExporter/wiki#community-guides)**
   * [**Troubleshooting**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
     * [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
     * [System.OutOfMemoryException](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#systemoutofmemoryexception)
