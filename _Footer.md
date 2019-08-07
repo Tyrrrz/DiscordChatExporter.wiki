@@ -1,0 +1,1 @@
+DiscordChatExporter | Copyright © 2017-2019 Alexey Golub
