@@ -4,8 +4,6 @@
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest)
   * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions)
   * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions)
-    * [Debian](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#debian-9)
-    * [Ubuntu](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#ubuntu-18)
   * [Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)
 
 
