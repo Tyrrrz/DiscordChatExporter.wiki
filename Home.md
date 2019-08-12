@@ -9,8 +9,6 @@
 * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest)
 * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions)
 * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions)
-  * [Debian](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#debian-9)
-  * [Ubuntu](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions#ubuntu-18)
 * [Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)
 
 ## Guides
@@ -23,7 +21,7 @@
 ### Community Guides
 * [Publishing to GitHub Pages with Minimal Mistakes (Jekyll)](https://didecentral.com/contributors-guide/discord-archive-howto/)
 
-## [Troubleshooting](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
+## Troubleshooting
 * [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
 * [System.OutOfMemoryException](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#systemoutofmemoryexception)
 * [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
