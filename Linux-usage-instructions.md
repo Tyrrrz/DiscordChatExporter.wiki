@@ -50,7 +50,9 @@ The GUI version of DiscordChatExporter runs on well on wine, with the exception 
 
 ### Installing wine-staging 
 Follow the instructions on the page corresponding to your distribution for the wine-staging package. 
-Ubuntu/Debian: [https://wiki.winehq.org/Ubuntu](this page)
+
+Ubuntu: https://wiki.winehq.org/Ubuntu
+
 Debian: https://wiki.winehq.org/Debian
 
 Pages for other distributions can be found here: https://wiki.winehq.org/Download
