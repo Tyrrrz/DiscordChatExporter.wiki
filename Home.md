@@ -21,7 +21,7 @@
 ### Community Guides
 * [Publishing to GitHub Pages with Minimal Mistakes (Jekyll)](https://didecentral.com/contributors-guide/discord-archive-howto/)
 
-## Troubleshooting
+## FAQ & Troubleshooting
 * [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
 * [System.OutOfMemoryException](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#systemoutofmemoryexception)
 * [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
