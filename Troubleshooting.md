@@ -25,7 +25,7 @@ Try using date ranges or partitioning. (Issue [#125](https://github.com/Tyrrrz/D
 # CLI
 
 ### How do I use the CLI?
-Just run the CLI without parameters, it should output the usage instructions.
+Just run the CLI with the `-h` parameter, it should output the usage instructions.
 If you're using Docker, please refer to the [Docker Usage Instructions](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions).
 
 ### How do I export to TXT, CSV or Light HTML?
