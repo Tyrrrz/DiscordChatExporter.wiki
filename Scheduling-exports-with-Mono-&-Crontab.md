@@ -22,7 +22,7 @@ EXPORTFORMAT=<format>
 # Available export formats: PlainText, HtmlDark, HtmlLight, Csv
 # /\ CaSe-SeNsItIvE /\
 
-cd $EXEPATH || exit
+cd $EXEPATH || exit 1
 
 if [[ "$TOKENTYPE" == "BOT" ]]; then
 ISBOTYES=-b
