@@ -20,7 +20,6 @@ FILENAME=<name>
 EXPORTDIRECTORY=<dir>
 EXPORTFORMAT=<format>
 # Available export formats: PlainText, HtmlDark, HtmlLight, Csv
-# /\ CaSe-SeNsItIvE /\
 
 cd $EXEPATH || exit 1
 
