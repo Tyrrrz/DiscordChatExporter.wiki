@@ -68,7 +68,7 @@ exit 0
 
 **Remember to escape spaces** (add `\` before spaces)!<br/><br/>
 
-**4.** Give the shell script permissions with `sudo chmod 755 /path/to/DiscordChatExporter/cron.sh`
+**4.** Give the script permissions with `sudo chmod 755 /path/to/DiscordChatExporter/cron.sh`
 
 **5.** Add a new job to crontab using `sudo crontab –e`
 
