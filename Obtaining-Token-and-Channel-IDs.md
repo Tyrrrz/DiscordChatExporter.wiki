@@ -1,3 +1,7 @@
+# NEVER SHARE YOUR TOKEN
+A token gives <u>full access</u> to an account, treat it like a password.
+#
+
 ### How to get User Token
 1. Press Ctrl+Shift+I (⌘⌥I on Mac) on Discord to show developer tools
 2. Navigate to the `Application` tab
