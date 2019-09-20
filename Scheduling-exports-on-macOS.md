@@ -95,7 +95,7 @@ After copying and pasting, make sure the file/folder name is not missing. And if
 
 **5.** Save the file as `filename.sh` not `.txt`
 
-**6.** Open Terminal.app, type `sudo chmod +x`, press the SPACE key, then drag & drop the folder into the Terminal window and hit RETURN. You may be prompted for your password, and you won't be able to see it while typing.
+**6.** Open Terminal.app, type `sudo chmod +x`, press the SPACE key, then drag & drop the folder into the Terminal window and hit RETURN. You may be prompted for your password, and you won't be able to see it as you type.
 
 ## 2. Creating the .plist file
 
