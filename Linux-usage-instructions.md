@@ -11,12 +11,6 @@ Replace `TOKEN` and `CHANNEL`, then run this command to export:
 ```
 $ mono DiscordChatExporter.Cli.exe export -t TOKEN -c CHANNEL
 ```
-## Automatic Installation
-**First run**<br/>
-Download and unzip the [latest tool](https://github.com/RenanYudi/DiscordChatExporter-Unix/releases/latest). In Terminal:<br/>
-**1.** `cd` to its directory<br/>
-**2.** Run `chmod +x maclinux.command` as root<br/>
-**3.** Run `./maclinux.command` as root
 
 ##
 To use the tool again just:<br/>
