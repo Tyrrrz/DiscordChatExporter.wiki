@@ -1,4 +1,3 @@
-## Manual Installation
 ### Installing Homebrew and Mono
 
 [Homebrew](https://brew.sh/) is a popular package manager for macOS. It works similarly to `apt` on Linux. <br/>
