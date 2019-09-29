@@ -18,14 +18,14 @@ cd $EXEPATH
 
 If($TOKENTYPE -match "BOT"){$ISBOTYES = "-b"}
 Else{$ISBOTYES = ""}
-.\DiscordChatExporter.Cli.exe export -t $TOKEN $ISBOTYES -c $CHANNEL -f $EXPORTFORMAT -o export.tmp
+.\DiscordChatExporter.Cli.exe export -t $TOKEN $ISBOTYES -c $CHANNEL -f $EXPORTFORMAT -o "$FILENAME.tmp"
 
 $Date = Get-Date -Format "yyyy-MM-dd HH-mm"
 
-If($EXPORTFORMAT -match "PlainText"){mv export.tmp -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.txt"}
-ElseIf($EXPORTFORMAT -match "HtmlDark"){mv export.tmp -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.html"}
-ElseIf($EXPORTFORMAT -match "HtmlLight"){mv export.tmp -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.html"}
-ElseIf($EXPORTFORMAT -match "Csv"){mv export.tmp -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.csv"}
+If($EXPORTFORMAT -match "PlainText"){mv "$FILENAME.tmp" -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.txt"}
+ElseIf($EXPORTFORMAT -match "HtmlDark"){mv "$FILENAME.tmp" -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.html"}
+ElseIf($EXPORTFORMAT -match "HtmlLight"){mv "$FILENAME.tmp" -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.html"}
+ElseIf($EXPORTFORMAT -match "Csv"){mv "$FILENAME.tmp" -Destination "$EXPORTDIRECTORY\$FILENAME-$Date.csv"}
 exit
 ```
 
