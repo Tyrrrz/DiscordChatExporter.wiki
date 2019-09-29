@@ -1,6 +1,4 @@
 # Command line
-
-## Manual Installation
 ### Installing Mono
 Please follow the [instructions provided here](https://www.mono-project.com/download/stable/).
 
