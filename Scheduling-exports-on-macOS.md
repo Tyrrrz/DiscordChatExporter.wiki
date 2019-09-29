@@ -72,7 +72,7 @@ exit 0
 
  `<channel>` with a [Channel ID](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
 
- `<exe>` with the .exe path (e.g. `/Users/user/Desktop/DiscordChatExporter`) 
+ `<exe>` with the .exe **directory's path** (e.g. `/Users/user/Desktop/DiscordChatExporter`) 
 
  `<name>` with a filename without spaces
 
