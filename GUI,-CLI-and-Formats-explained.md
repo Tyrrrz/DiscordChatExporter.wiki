@@ -133,7 +133,7 @@ DiscordChatExporter.Cli.exe export -t "Mjg5ODIz" -b -c 53555
 ### Changing the format
 You can change the export format to `HtmlDark`, `HtmlLight`, `Txt` or `Csv` by using `-f format`
 ```powershell
-DiscordChatExporter.Cli.exe export -t "mfa.Ifrn" -c 53555 -f txt
+DiscordChatExporter.Cli.exe export -t "mfa.Ifrn" -c 53555 -f PlainText
 ```
 
 ### Changing the output filename
