@@ -17,10 +17,16 @@
 
 If you're not comfortable with **Windows'** Command Line (cmd), please choose the GUI.<br/>
 **macOS** users can only use the CLI version.<br/>
-**Linux** users may be able run the GUI version, but with some constraints.
+**Linux** users might be able run the GUI version, but with some constraints.
 
-**(Skip to [Using the CLI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-cli))**
+**(Skip to [Using the CLI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-cli) or [File Formats](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#file-formats))**
 # Using the GUI
+### Community Video Guide
+
+Special thanks to [TroubleChute](https://www.youtube.com/channel/UCkih2oVTbXPEpVwE-U7kmHw).
+
+[![](https://i.imgur.com/1oymJmE.jpg)](http://www.youtube.com/watch?v=3JwpN9cl5KE "How to: Export a Discord Chat Log | PM’s or text channels")
+### Text Guide
 **1.** After extracting the `.zip`, open `DiscordChatExporter.exe`
 
 **2.** Paste your token in the upper text box and hit ENTER, or click the arrow (→). Please refer to the on-screen instructions to get your token.<br/>
