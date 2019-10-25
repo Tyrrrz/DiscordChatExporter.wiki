@@ -25,7 +25,7 @@ If you're not comfortable with **Windows'** Command Line (cmd), please choose th
 
 Special thanks to [TroubleChute](https://www.youtube.com/channel/UCkih2oVTbXPEpVwE-U7kmHw).
 
-[![](https://i.imgur.com/1oymJmE.jpg)](http://www.youtube.com/watch?v=3JwpN9cl5KE "How to: Export a Discord Chat Log | PM’s or text channels")
+[![](https://i.imgur.com/ByMpwSW.png)](http://www.youtube.com/watch?v=3JwpN9cl5KE "How to: Export a Discord Chat Log | PM’s or text channels")
 ### Text Guide
 **1.** After extracting the `.zip`, open `DiscordChatExporter.exe`
 
