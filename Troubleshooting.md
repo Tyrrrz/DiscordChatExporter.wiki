@@ -36,7 +36,7 @@ Try using date ranges or partitioning. (Issue [#125](https://github.com/Tyrrrz/D
 
 ### How do I use the CLI?
 Check the following page: 
-* [Using the CLI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-cli).
+* [Using the CLI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-cli)
 
 If you're using **Docker**, please refer to the [Docker Usage Instructions](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions).
 
