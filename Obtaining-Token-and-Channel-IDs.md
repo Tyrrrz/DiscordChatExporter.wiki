@@ -1,4 +1,4 @@
-# NEVER SHARE YOUR TOKEN
+# » NEVER SHARE YOUR TOKEN «
 A token gives <u>full access</u> to an account, treat it like a password.
 #
 
@@ -9,6 +9,7 @@ A token gives <u>full access</u> to an account, treat it like a password.
 **4.** Select **Local Storage** > **https://discordapp.com** on the left<br/>
 **5.** Find **token** at the bottom and copy the value<br/>
 
+> Disappearing too quickly? [Try this instead](https://github.com/Tyrrrz/DiscordChatExporter/issues/76#issuecomment-412349261).
 
 ![](https://i.imgur.com/jhgOULp.gif)
 
