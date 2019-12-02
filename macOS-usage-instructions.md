@@ -12,7 +12,7 @@ After the installation is completed, execute:
     brew install mono
 
 ### Downloading and using DiscordChatExporter.Cli.exe
-Download the [latest version](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest), and extract it to a folder. 
+Download [DiscordChatExporter.CLI.zip](https://github.com/Tyrrrz/DiscordChatExporter/releases/tag/2.15) (2.15), and extract it to a folder. 
 
 In Terminal type `cd` , press the SPACE key, then drag & drop the folder into the Terminal window.
 
