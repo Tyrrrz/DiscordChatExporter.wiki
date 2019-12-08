@@ -1,7 +1,7 @@
 # » NEVER SHARE YOUR TOKEN «
 A token gives <u>full access</u> to an account, treat it like a password.
 
-<u>Automating user accounts/using user tokens in this way is technically against TOS, do at your own risk</u>
+Automating user accounts is technically against TOS, use at your own risk.
 #
 
 ### How to get User Token
