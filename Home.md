@@ -31,6 +31,6 @@
 
 ## FAQ & Troubleshooting
 * [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
-* [.NET Core Runtime is required](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#systemoutofmemoryexception)
+* [.NET Core Runtime is required](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#net-core-runtime-is-required)
 * [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
 * [**Other issues**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
