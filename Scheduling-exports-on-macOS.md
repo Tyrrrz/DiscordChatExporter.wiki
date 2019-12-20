@@ -1,3 +1,6 @@
+# » OUTDATED «
+# This guide will NOT work as of 2.16
+
 Scheduling on macOS is a bit tricky, but it should work if you follow the instructions accordingly.
 
 Make sure you already have DiscordChatExporter and Mono properly installed ([instructions here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions)).
@@ -229,7 +232,7 @@ Every Sunday at midnight and every Wednesday full hour (xx:00). Notice the inclu
 * If macOS has a single user:
   * If you want to export when the user is logged in, choose the first one.<br/>
   * If you want the script to always run, choose the seconds one.<br/>
-* If macOS has a multiple users:
+* If macOS has multiple users:
   * If you want the script to run only when a certain user is logged in, choose the first one.<br/> 
   * If you want the script to always run, choose the second one.<br/> 
 
