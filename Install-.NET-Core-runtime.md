@@ -8,8 +8,8 @@
 
 [![](https://i.imgur.com/K6WdpaY.png)](https://dotnet.microsoft.com/download/dotnet-core/current/runtime)
 
-The **x64** installer is for **64-bits** systems<br/>
-The **x86** installer is for **32-bits** systems
+The **x64** installer is for **64-bit** systems<br/>
+The **x86** installer is for **32-bit** systems
 
 
 [How can I tell if my computer is running a 32-bit or a 64-bit version?](https://support.microsoft.com/help/15056/windows-32-64-bit-faq)
@@ -17,7 +17,7 @@ The **x86** installer is for **32-bits** systems
 ## macOS
 
 [Click the recommended version in this page](https://dotnet.microsoft.com/download/dotnet-core)<br/>
-Look for the download link in the '.NET Core Runtime' table:<br/>
+Look for the download link in the '.NET Core Runtime' (not preview) table:<br/>
 
 ![](https://i.imgur.com/d9GwLZn.png)
 
