@@ -17,7 +17,7 @@ The **x86** installer is for **32-bit** systems
 ## macOS
 
 [Click the recommended version in this page](https://dotnet.microsoft.com/download/dotnet-core)<br/>
-Look for the download link in the '.NET Core Runtime' (not preview) table:<br/>
+Look for the download link in the '.NET Core Runtime' (not the preview version) table:<br/>
 
 ![](https://i.imgur.com/d9GwLZn.png)
 
