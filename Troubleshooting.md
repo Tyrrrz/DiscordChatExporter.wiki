@@ -27,9 +27,6 @@ Check the following page:
 Check the following page:
 * [Installing .NET Core Runtime](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime)
 
-### Empty files
-Blank, 0 kB files may be created under some circumstances. This is a known issue. ([#246](https://github.com/Tyrrrz/DiscordChatExporter/issues/246))
-
 # CLI
 
 ### How do I use the CLI?
