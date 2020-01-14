@@ -103,7 +103,7 @@ dotnet DiscordChatExporter.Cli.dll
 To use the commands, you'll need a token. For the instructions on how to get a token, please refer to [this page](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs), or run `DiscordChatExporter.Cli.exe guide`.
 To get help about a specific command, please run:
 ```powershell
-DiscordChatExporter.Cli.exe -h command
+DiscordChatExporter.Cli.exe command -h
 ```
 
 ## export
