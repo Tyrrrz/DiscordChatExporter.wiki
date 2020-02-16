@@ -1,3 +1,5 @@
+![Might look different depending on your macOS version](https://i.imgur.com/gA8jFjJ.png)
+
 ### Installing .NET Core runtime
 Please follow the [instructions provided here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime).
 
