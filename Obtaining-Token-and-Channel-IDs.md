@@ -1,5 +1,5 @@
 # → NEVER SHARE YOUR TOKEN ←
-**Do NOT scan strange QR Codes with Discord on your phone.**
+**Do NOT scan strange QR codes with Discord on your phone.**
 
 A token gives <u>full access</u> to an account.<br/>
 To reset a user token, change your account's password.<br/>
