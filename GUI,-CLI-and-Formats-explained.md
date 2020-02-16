@@ -67,7 +67,7 @@ More info about .NET date formats [here](https://docs.microsoft.com/en-us/dotnet
 
 **1.** After extracting the `.zip`, open `cmd` (`Terminal` on **macOS** and **Linux**).
 
-**2.** Change the current directory to DCE's folder with `cd C:\path\to\directory`.
+**2.** Change the current directory to DCE's folder with `cd C:\path\to\directory`. Press ENTER to run the commands after writing them.
 <br/><br/>
 **Windows** users can quickly get the directory's path by clicking the address bar while inside the folder.<br/>
 ![](https://i.imgur.com/XncnhC2.gif)<br/><br/>
