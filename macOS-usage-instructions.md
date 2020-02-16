@@ -1,9 +1,9 @@
 ![Might look different depending on your macOS version](https://i.imgur.com/gA8jFjJ.png)
 
-### Installing .NET Core runtime
+### Step 1: Install .NET Core runtime
 Please follow the [instructions provided here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime).
 
-### Downloading and using DiscordChatExporter.Cli.exe
+### Step 2: Downloading and using DiscordChatExporter.Cli.exe
 **1.** Download [DiscordChatExporter.CLI.zip](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest) and extract it to a folder.<br/>
 **2.** Search for `Terminal.app` in Spotlight (⌘+SPACE) and open it.<br/>
 **3.** In the Terminal window, type `cd` , press the SPACE key, then drag & drop the extracted folder into the window, press RETURN.<br/>
