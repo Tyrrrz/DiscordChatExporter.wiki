@@ -2,7 +2,7 @@
 
   **Installation & Usage**
 
-  **1.:** [Get .NET Core Runtime](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime)<br/>
+  **1.** [Get .NET Core Runtime](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime)<br/>
   **2.** [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#gui-or-cli) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/macOS-usage-instructions) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Linux-usage-instructions) | [Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)<br/>
   **3.** Getting Started:
   * [Using the GUI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-gui-)
