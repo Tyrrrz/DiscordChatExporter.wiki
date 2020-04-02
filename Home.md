@@ -13,16 +13,13 @@
 **Step 3:** Getting Started:
   * [Using the GUI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-gui-)
   * [Using the CLI](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#using-the-cli-)
-  * [Which File Format to use?](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#file-formats-)
+  * [File Formats](https://github.com/Tyrrrz/DiscordChatExporter/wiki/GUI%2C-CLI-and-Formats-explained#file-formats-)
 
 ## Guides
 * [How to get Token and Channel IDs](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
 * [Saving HTML for offline viewing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Storing-HTML-locally)
-* **Export Scheduling**
+* **Export Scheduling with CLI**
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Mono-&-Crontab)
-
-### Community Guides
-* [Publishing to GitHub Pages with Minimal Mistakes (Jekyll)](https://didecentral.com/contributors-guide/discord-archive-howto/) ([click here if the page is down](https://webcache.googleusercontent.com/search?client=firefox-b-d&q=cache%3Ahttps%3A%2F%2Fdidecentral.com%2Fcontributors-guide%2Fdiscord-archive-howto%2F))
 
 ## FAQ & Troubleshooting
 * [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
