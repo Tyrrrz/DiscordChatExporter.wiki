@@ -262,7 +262,8 @@ This command exports all channels of a Server.
 
 > Options with an asterisk (**\***) are required. The order of the options doesn't matter.<br/>
 
-This command outputs a list of channels a Server has.<br/>
+This command outputs the server channels. Example:<br/>
+`Channel ID | Name`<br/><br/>
 To save the output to a file, run the command below. If the file already exists, it will be overwritten.
 ```powershell
 DiscordChatExporter.exe channels -t "mfa.Ifrn" -g 21814  > C:\path\to\output.txt
