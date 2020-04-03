@@ -22,7 +22,9 @@
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Mono-&-Crontab)
 
 ## FAQ & Troubleshooting
-* [It crashes/fails](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#it-crashesfails)
+* [General questions](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#general)
+* [First steps help](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#first-steps)
+* [It's crashing/failing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#DCE-is-crashingfailing)
 * [.NET Core Runtime is required](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#net-core-runtime-is-required)
 * [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
-* [**Other issues**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
+* [**More help**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
