@@ -50,6 +50,7 @@ Special thanks to [TroubleChute](https://www.youtube.com/channel/UCkih2oVTbXPEpV
 
 **3.** DCE will display your Direct Messages and a sidebar with your server list. Select the channel you would like to export, then click the ![](https://i.imgur.com/dnTOlDa.png) button to continue.<br/>
 > 💡 Tip: You can export multiple channels at once by holding `CTRL` or `SHIFT` while selecting.<br/>
+> Double-click a channel to export it without needing to click the ![](https://i.imgur.com/dnTOlDa.png) button.
 
 
 <img src="https://i.imgur.com/w4PCVxK.png" height="400" />
@@ -70,6 +71,8 @@ You can customize how dates are formatted in the exported files at the settings 
 * To change it to `09-17-19 11:34 PM` use `MM-dd-yy hh:mm tt`<br/>
 * To change it to `17-09-2019 23:34` use `dd-MM-yyyy HH:mm`<br/>
 * To change it to `2019-09-17 23:34:05.6534` use `yyyy-MM-dd HH:mm:ss.ffff`<br/>
+* To change it to UTC `2019-09-18 04:34:05Z` use `u`<br/>
+* To display the time zone, add `K`. E.g. to show `17-Sep-19 11:34 PM (UTC-05:00)` use `dd-MMM-yy hh:mm tt (UTCK)`<br/>
 
 More info about .NET date formats [here](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 
@@ -189,6 +192,8 @@ This setting changes how dates are formatted in the exported files.<br/>
 * To change it to `09-17-19 11:34 PM` use `MM-dd-yy hh:mm tt`<br/>
 * To change it to `17-09-2019 23:34` use `dd-MM-yyyy HH:mm`<br/>
 * To change it to `2019-09-17 23:34:05.6534` use `yyyy-MM-dd HH:mm:ss.ffff`<br/>
+* To change it to UTC `2019-09-18 04:34:05Z` use `u`<br/>
+* To display the time zone, add `K`. E.g. to show `17-Sep-19 11:34 PM (UTC-05:00)` use `dd-MMM-yy hh:mm tt (UTCK)`<br/>
 
 
 More info about .NET date formats [here](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
