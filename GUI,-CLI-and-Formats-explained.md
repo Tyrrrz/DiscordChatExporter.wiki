@@ -56,8 +56,8 @@ Special thanks to [TroubleChute](https://www.youtube.com/channel/UCkih2oVTbXPEpV
 <img src="https://i.imgur.com/w4PCVxK.png" height="400" />
 
 **4.** In this screen you can customize the following:
-* **Export format** - HTML (Dark), HTML (Light), Plain Text and CSV
-* **Date range** - (Optional) Only exports messages sent in the provided date range. Only one value is required if you want to use this option. 
+* **Export format** - HTML (Dark), HTML (Light), TXT, CSV and JSON
+* **Date range (from/to)** - (Optional) Only exports messages sent in the provided date range. Only one value (from/to) is required if you want to use this option. 
   > Please notice that the time defaults to **12:00 AM**. This means that if you choose to export between Sep 17th and Sep 18th, messages from the 18th won't be exported.
 * **Partitioning** - (Optional) Splits files after a given number of messages. For example, a channel with 36 messages set to be partitioned every 10 messages will output 4 files.
 
