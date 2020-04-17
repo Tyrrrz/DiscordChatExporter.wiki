@@ -94,7 +94,7 @@ More info about .NET date formats [here](https://docs.microsoft.com/en-us/dotnet
 You can also drag and drop the folder on **every platform**.</br>
 ![](https://i.imgur.com/sOpZQAb.gif)
 
-**3.** Let's start by listing the available commands:
+**3.** Let's start by listing the available commands. Type the following command and press ENTER to run it:
 ```powershell
 DiscordChatExporter.Cli.exe
 ```
