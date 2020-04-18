@@ -63,7 +63,7 @@ Check the following pages:
 Check the following pages to learn how to schedule **DiscordChatExporter.CLI** runs (advanced): 
 * [Windows scheduling](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows)
 * [macOS scheduling](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) 
-* [Linux scheduling](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Mono-&-Crontab)
+* [Linux scheduling](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Cron)
 
 ### The file is too big, I can't open it!
 Try opening it with a different program or use a different file format, like `TXT` (aka `PlainText`).
