@@ -3,6 +3,7 @@
 * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime#windows)
 * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime#macos)
 * [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime#linux)
+* [Docker](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions)
 
 ## Windows
 
@@ -33,6 +34,9 @@ Check out the instructions for your distro:
 * [Fedora 31](https://docs.microsoft.com/dotnet/core/install/linux-package-manager-fedora31)
 
 For other distros and versions, please check the _'Linux package managers'_ menu on the left of [this page](https://docs.microsoft.com/dotnet/core/install/linux-package-managers).
+
+## Docker
+Please refer to the [Docker usage instructions](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Docker-usage-instructions) page.
 
 ## Verify installation
 
