@@ -23,7 +23,7 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 **4.** Press **Ctrl+R** (⌘R) to reload<br/>
 **5.** Find **token** at the bottom and copy the value<br/>
 
-> Disappearing too quickly? [Try this instead](https://github.com/Tyrrrz/DiscordChatExporter/issues/76#issuecomment-412349261).
+> Disappearing too quickly? [Try this instead](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#my-token-is-disappearing-too-quickly-i-cant-copy-it).
 
 ![](https://i.imgur.com/jhgOULp.gif)
 
