@@ -17,7 +17,6 @@
 
 ## Guides
 * [How to get Token and Channel IDs](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
-* [Saving HTML for offline viewing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Storing-HTML-locally)
 * **Export Scheduling with CLI**
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Cron)
 
@@ -26,5 +25,5 @@
 * [First steps help](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#first-steps)
 * [It's crashing/failing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#DCE-is-crashingfailing)
 * [.NET Core Runtime is required](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#net-core-runtime-is-required)
-* [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
+* [Errors](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#errors)
 * [**More help**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
