@@ -20,5 +20,5 @@
   * [First steps help](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#first-steps)
   * [It's crashing/failing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#DCE-is-crashingfailing)
   * [.NET Core Runtime is required](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#net-core-runtime-is-required)
-  * [Unhandled Exception](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#unhandled-exception)
+  * [Errors](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#errors)
   * [**More help**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting)
