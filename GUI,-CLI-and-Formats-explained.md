@@ -351,4 +351,4 @@ You can open `.csv` files with text editors, such as Notepad, or spreadsheet pro
 
 #
 Further reading: [Storing HTML files locally for offline viewing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Storing-HTML-locally), [.NET date formats](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings)<br/>
-Special thanks to [@RenanYudi](https://github.com/RenanYudi)
+Special thanks to [@Yudi](https://github.com/Yudi)
