@@ -27,7 +27,7 @@ If you're using the GUI, be aware that your token will be saved to a plain text 
 ### Why should I be worried about the safety of my Token?
 A token can be used to log into your account, so treat it like a password and never share it.
 
-### How can I reset my Token?
+### How can I reset my token?
 Follow the [instructions here](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs).
 
 ### Will I get banned if I use this?
@@ -43,7 +43,7 @@ No, DCE cannot access them since they have been permanently deleted from Discord
 Yes, if your account has access to them.
 
 ### Can DCE download images?
-DiscordChatExporter itself doesn't save images to your PC, but you can "extract" the images from an HTML file if you [save it for offline viewing](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Storing-HTML-locally).
+Yes, and other media too. Export using the "Download referenced media content" (--media) option.
 
 ### Can the exported chats be shared?
 Yes.
