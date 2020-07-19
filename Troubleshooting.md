@@ -135,11 +135,6 @@ Adding `/usr/local/share/dotnet` to your `PATH` might solve it.<br>
 ### Errors
 
 ```
-<input>(x,y) : error : Unexpected exception when calling ResolveUrl
-```
-↳ This is a known bug and a fix is coming soon.
-
-```
 DiscordChatExporter.Core.Exceptions.HttpErrorStatusCodeException: Error HTTP status code: Unauthorized - UNAUTHORIZED
 ...
 ```
