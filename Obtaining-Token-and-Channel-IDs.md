@@ -50,3 +50,5 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 **3.** Navigate to the `Console` tab<br/>
 **4.** Type `window.location.href` and press Enter<br/>
 **5.** Copy the first long sequence of numbers inside the URL
+
+Make sure you're not copying the user's ID; the easiest way to get a private channel's ID is to just take the number sequence in the channel's URL.
