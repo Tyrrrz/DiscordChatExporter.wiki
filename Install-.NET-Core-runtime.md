@@ -23,8 +23,6 @@ Look for the download link in the '**.NET Core Runtime**' (not the preview versi
 
 ![](https://i.imgur.com/d9GwLZn.png)
 
-[**Troubleshooting: dotnet command not found**](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#dotnet-command-not-found)
-
 ## Linux
 
 **You only need to install .NET Core <u>Runtime</u>**
