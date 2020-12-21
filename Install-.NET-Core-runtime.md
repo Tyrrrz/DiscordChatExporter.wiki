@@ -16,6 +16,11 @@ The **x86** installer is for **32-bit** systems
 
 [How can I tell if my computer is running a 32-bit or a 64-bit version?](https://support.microsoft.com/help/15056/windows-32-64-bit-faq)
 
+Direct download links:
+
+- [Windows x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.10-windows-x64-installer)
+- [Windows x86](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.10-windows-x86-installer)
+
 ## macOS
 
 [Click the recommended version in this page](https://dotnet.microsoft.com/download/dotnet-core)<br/>
