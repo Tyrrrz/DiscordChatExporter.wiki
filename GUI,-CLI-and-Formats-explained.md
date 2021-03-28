@@ -36,7 +36,7 @@ If you're not comfortable with **Windows'** Command Line (cmd), please choose th
 # Using the GUI ↴
 ### Community video guide ↴
 
-[![Video tutorial](https://i.ytimg.com/vi/jjtu0VQXV7I/hqdefault.jpg))](https://youtube.com/watch?v=jjtu0VQXV7I)
+[![Video tutorial](https://i.ytimg.com/vi/jjtu0VQXV7I/hqdefault.jpg)](https://youtube.com/watch?v=jjtu0VQXV7I)
 
 > Video by [NoIntro Tutorials](https://youtube.com/channel/UCFezKSxdNKJe77-hYiuXu3Q).
 
