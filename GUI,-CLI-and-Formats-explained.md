@@ -36,10 +36,9 @@ If you're not comfortable with **Windows'** Command Line (cmd), please choose th
 # Using the GUI ↴
 ### Community video guide ↴
 
-**This video is outdated.** Please [install .NET Core Runtime](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime) before following the steps in the video.<br>
+[![Video tutorial](https://i.ytimg.com/vi/jjtu0VQXV7I/hqdefault.jpg))](https://youtube.com/watch?v=jjtu0VQXV7I)
 
-<a href="http://www.youtube.com/watch?v=3JwpN9cl5KE"><img src="https://i.imgur.com/ByMpwSW.png" width="400" title="How to: Export a Discord Chat Log | PM’s or text channels" /></a><br>
-> Special thanks to [TroubleChute](https://www.youtube.com/channel/UCkih2oVTbXPEpVwE-U7kmHw).
+> Video by [NoIntro Tutorials](https://youtube.com/channel/UCFezKSxdNKJe77-hYiuXu3Q).
 
 ### Text guide ↴
 **1.** After extracting the `.zip`, open `DiscordChatExporter.exe`
