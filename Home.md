@@ -20,6 +20,12 @@
 * **Export Scheduling with CLI**
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Cron)
 
+## Video tutorial
+
+- Video by [NoIntro Tutorials](https://youtube.com/channel/UCFezKSxdNKJe77-hYiuXu3Q) (using DiscordChatExporter GUI)
+
+[![Video tutorial](https://i.ytimg.com/vi/jjtu0VQXV7I/hqdefault.jpg)](https://youtube.com/watch?v=jjtu0VQXV7I)
+
 ## FAQ & Troubleshooting
 * [General questions](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#general)
 * [First steps help](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#first-steps)
