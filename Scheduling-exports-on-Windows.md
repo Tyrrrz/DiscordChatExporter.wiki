@@ -1,4 +1,4 @@
-We'll be using [DiscordChatExporter CLI](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest), PowerShell and Task Scheduler.
+We'll be using [DiscordChatExporter CLI](https://github.com/Tyrrrz/DiscordChatExporter/releases/latest), PowerShell, and Task Scheduler.
 #
 
 **1.** Open a text editor such as Notepad and paste:
@@ -63,9 +63,9 @@ Please notice your computer must be turned on so the exportation can occur.
 
 **1.** Press Windows + R, type `taskschd.msc` and press ENTER
 
-**2.** Select `Task Scheduler Library`, create a Basic Task and follow the instructions on-screen
+**2.** Select `Task Scheduler Library`, create a Basic Task, and follow the instructions on-screen
 
-<img src="https://i.imgur.com/MHRVGDi.png" height="500" />
+<img src="https://i.imgur.com/MHRVGDi.png" height="500"/>
 
 [ ![](https://i.imgur.com/m2DKhA8.png) ](https://i.imgur.com/3gHkF0t.png)
 
@@ -82,4 +82,4 @@ Please notice your computer must be turned on so the exportation can occur.
 ![](https://i.imgur.com/LHgXp9Q.png)
 
 #
-Special thanks to [@RenanYudi](https://github.com/RenanYudi)
+Special thanks to [@Yudi](https://github.com/Yudi)
