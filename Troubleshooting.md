@@ -164,11 +164,6 @@ Red Hat: `cert-sync --user /etc/pki/tls/certs/ca-bundle.crt`
     
 If it still doesn't work, try mozroots: `mozroots --import --ask-remove`
 
-```
-System.InvalidOperationException: Could not find color or style '...'.
-```
-↳ This is a [known issue](https://github.com/Tyrrrz/DiscordChatExporter/issues/557).
-
 ***
 ❓ If you still have unanswered questions, feel free to [create a new discussion](https://github.com/Tyrrrz/DiscordChatExporter/discussions/new).  
 🐞 If you have encountered a problem that's not described here, has not [been discussed before](https://github.com/Tyrrrz/DiscordChatExporter/discussions), and is not a [known issue](https://github.com/Tyrrrz/DiscordChatExporter/issues?q=is%3Aissue), please [create a new discussion](https://github.com/Tyrrrz/DiscordChatExporter/discussions/new) or [open a bug report](https://github.com/Tyrrrz/DiscordChatExporter/issues/new).
