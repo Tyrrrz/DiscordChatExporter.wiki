@@ -40,7 +40,7 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 
 ### How to get a Server ID or a Server Channel ID
 **1.** Open Discord Settings<br/>
-**2.** Go to the **Appearance** section<br/>
+**2.** Go to the **Advanced** section<br/>
 **3.** Enable **Developer Mode**<br/>
 **4.** Right click on the desired server or channel and click Copy ID<br/>
 
