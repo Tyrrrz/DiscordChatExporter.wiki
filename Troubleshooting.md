@@ -60,7 +60,8 @@ No, DCE is an exporter.
 ### How can I find my token?
 Check the following page: [Obtaining token](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
 
-### My token is disappearing too quickly, I can't copy it!
+### I can't find/copy my token!
+Try this instead:  
 **1.** Open the developer tools by pressing **Ctrl+Shift+I** (⌘⌥I on a Mac) on Discord  
 **2.** Go to the **Network** tab  
 **3.** Press **Ctrl+R** (⌘R) to reload  
