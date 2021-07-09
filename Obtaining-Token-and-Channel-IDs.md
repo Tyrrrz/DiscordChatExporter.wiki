@@ -3,7 +3,7 @@
 
 A token gives <u>full access</u> to an account.  
 To reset a user token, change your account password.  
-To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs#how-to-get-bot-token)".
+To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs#how-to-get-a-bot-token)".
 
 #
 **Index**
@@ -48,7 +48,7 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 
 ### How to get a Direct Message Channel ID
 **1.** Open the desired direct message channel  
-**2.** Press Ctrl+Shift+I (⌘⌥I on macOS) on Discord to show developer tools  
+**2.** Press **Ctrl+Shift+I** (⌘⌥I on macOS) on Discord to show developer tools  
 **3.** Navigate to the `Console` tab  
 **4.** Type `window.location.href` and press Enter  
 **5.** Copy the first long sequence of numbers inside the URL 
