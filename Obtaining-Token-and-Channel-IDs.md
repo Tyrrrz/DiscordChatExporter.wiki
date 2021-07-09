@@ -17,16 +17,18 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 ### How to get a User Token
 > Automating user accounts is technically against TOS, use at your own risk.
 
-**1.** Open and login to Discord on the browser<br/>
+**1.** Open and login using the Discord desktop app<br/>
+> But the same steps apply if using Discord.com via Chrome or Brave
+
 **2.** Press **Ctrl+Shift+I** (⌘⌥I on Mac) to open the **Developer tools** pane<br/>
 **3.** Press **Ctrl+Shift+M** (⌘⇧M on Mac) to **Toggle device toolbar** (enables **Device Mode**)<br/>
 **4.** Navigate to the **Application** tab<br/>
-**5.** Select **Local Storage** > **https://discordapp.com** on the left<br/>
+**5.** On the left, expand **Local Storage** and select **https://discordapp.com**<br/>
 **6.** Type `token` into the Filter box<br/>
 **7.** If the **token** key does not appear, press **Ctrl+R** (⌘R) to reload<br/>
 **8.** Copy the value for the **token** key<br/>
 
-> Disappearing too quickly? [Try this instead](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#my-token-is-disappearing-too-quickly-i-cant-copy-it).
+> Token disappearing too quickly? [Try this instead](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#my-token-is-disappearing-too-quickly-i-cant-copy-it).
 
 ![](https://i.imgur.com/jhgOULp.gif)
 
