@@ -22,7 +22,7 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 **3.** Press **Ctrl+Shift+M** (⇧⌘M) to toggle **device toolbar**  
 **4.** Navigate to the **Application** tab  
 **5.** On the left, expand **Local Storage** and select **https꞉//discord.com**  
-**6.** Type `token` into the **Filter** box  
+**6.** Type `token` in the **Filter** box  
 **7.** If the **token** key does not appear, press **Ctrl+R** (⌘R) to reload  
 **8.** Copy the value of the **token** key  
 
