@@ -24,7 +24,7 @@ To reset a bot token, click on "[Regenerate](https://github.com/Tyrrrz/DiscordCh
 **5.** On the left, expand **Local Storage** and select **https꞉//discord.com**  
 **6.** Type `token` into the **Filter** box  
 **7.** If the **token** key does not appear, press **Ctrl+R** (⌘R) to reload  
-**8.** Copy the value for the **token** key  
+**8.** Copy the value of the **token** key  
 
 > Still can't copy your token? [Try these instructions instead](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#i-cant-findcopy-my-token).
 
