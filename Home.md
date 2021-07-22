@@ -17,6 +17,7 @@
 
 ## Guides
 * [How to get Token and Channel IDs](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)
+* [How to use message filters](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Message-filters)
 * **Export Scheduling with CLI**
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-Windows) | [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-on-macOS) | [Linux](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Scheduling-exports-with-Cron)
 
