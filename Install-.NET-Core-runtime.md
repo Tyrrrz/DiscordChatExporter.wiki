@@ -1,4 +1,7 @@
-**.NET Core v3.1 Runtime** is required by **DiscordChatExporter 2.16 and newer**.
+**.NET Core v3.1 Runtime** is required by **DiscordChatExporter v2.16 and newer**.
+If you are using GUI flavor of DiscordChatExporter, the runtime will be installed automatically (since v2.27.1).
+If you are using the CLI from Docker, installing the runtime on the host machine is not needed.
+
 * Install
   * [Windows](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime#windows)
   * [macOS](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Install-.NET-Core-runtime#macos)
