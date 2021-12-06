@@ -22,7 +22,7 @@ If you are using the CLI from Docker, installing the runtime on the host machine
 [Check out the latest version in this page](https://dotnet.microsoft.com/download/dotnet/6.0).  
 Look for the download link in the '**.NET Runtime**' section, under **Installers**:  
 
-[![](https://i.imgur.com/t3PB3NC.png)](https://dotnet.microsoft.com/download/dotnet/3.1)
+[![](https://i.imgur.com/t3PB3NC.png)](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 ## Linux
 
