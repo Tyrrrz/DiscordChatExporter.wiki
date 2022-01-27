@@ -126,9 +126,8 @@ Make sure you're [copying the DM Channel ID](https://github.com/Tyrrrz/DiscordCh
 DiscordChatExporter.Domain.Exceptions.DiscordChatExporterException: Authentication token is invalid.
 ...
 ```
-↳ Make sure the token is correct. If it is a bot token, don't forget to use `-b`.
+↳ Make sure the provided token is correct.
   
-
 
 ```
 DiscordChatExporter.Domain.Exceptions.DiscordChatExporterException: Requested resource does not exist.
@@ -140,13 +139,6 @@ DiscordChatExporter.Domain.Exceptions.DiscordChatExporterException: Requested re
 DiscordChatExporter.Domain.Exceptions.DiscordChatExporterException: Access is forbidden.
 ```
 ↳ This means you don't have access to the channel.
-  
-
-```
-Can't convert value "TOKEN" to type 'Boolean' for option --bot|-b.
-String 'TOKEN' was not recognized as a valid Boolean.
-```
-↳ `-b` does not require a value, it just tells that the token is a bot token. The correct usage is: `DiscordChatExporter.Cli.exe export -t BOTTOKEN -b -c CHANNEL`
   
 
 ```
