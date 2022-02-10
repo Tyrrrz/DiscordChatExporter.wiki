@@ -18,7 +18,7 @@ If you are using the CLI from Docker, installing the runtime on the host machine
 
 
 > 💡 [How can I tell if my computer is running a 32-bit (x86) or a 64-bit (x64) version of Windows?](https://support.microsoft.com/help/15056/windows-32-64-bit-faq)  
-💡 [Is my Mac using an Intel processor or Apple silicon?](https://support.apple.com/en-us/HT211814)
+💡 [Is my Mac using an Intel processor or Apple silicon?](https://support.apple.com/HT211814)
 
 **Otherwise:**  
 [Check out the latest version in this page](https://dotnet.microsoft.com/download/dotnet/6.0).  
