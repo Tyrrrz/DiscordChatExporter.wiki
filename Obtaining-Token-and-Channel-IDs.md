@@ -52,7 +52,7 @@ Your file should look similar to this:
 
 
 **4.** Restart Discord.  
-**5.** [Follow from step 2 of the "Through your web browser" section](#through-your-web-browser).
+**5.** [Follow these steps](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Troubleshooting#i-cant-findcopy-my-token).
 
 ***
 
