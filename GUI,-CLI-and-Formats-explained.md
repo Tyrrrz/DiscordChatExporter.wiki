@@ -128,8 +128,7 @@ Default: 1
 You can also drag and drop the folder on **every platform**.  
 ![](https://i.imgur.com/sOpZQAb.gif)
 
-**3.** Now we're ready to run the commands, but please note that the commands differ depending on your platform. The examples on this page follow the Windows format.  
-Non-Windows users will need to change the examples according to what is described below.
+**3.** Now we're ready to run the commands. The examples on this page follow the Windows file path format, change the file paths according to your system.  
 
 Let's do the following to list DCE's options:
 
