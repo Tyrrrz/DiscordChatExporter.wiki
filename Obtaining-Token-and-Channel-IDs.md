@@ -69,10 +69,10 @@ Your file should look similar to this:
 ***
 
 ### How to get a Bot Token
-**1.** Go to [Discord developer portal](https://discord.com/developers/applications/)
-**2.** Open your Application's settings
-**3.** Navigate to the **Bot** section on the left
-**4.** Under **Token** click **Copy**
+**1.** Go to [Discord developer portal](https://discord.com/developers/applications)  
+**2.** Open your Application's settings  
+**3.** Navigate to the **Bot** section on the left  
+**4.** Under **Token** click **Copy**  
 
 **Important**: your bot needs to have **Message Content Intent** enabled for it to be able to read messages!
 
