@@ -1,5 +1,5 @@
-# → NEVER SHARE YOUR TOKEN ←
-**Do NOT scan strange QR codes with Discord on mobile.**
+# → DO NOT SHARE YOUR TOKEN ←
+**Only scan QR codes taken directly from your browser.**
 
 A token gives <u>full access</u> to an account.  
 To reset a user token, change your account password.  
@@ -7,7 +7,12 @@ To reset a bot token, click on "[Regenerate](#how-to-get-a-bot-token)".
 
 #
 **Index**
-* [How to get a User Token](#how-to-get-a-user-token)
+* How to get a User Token
+  * [In Chrome](#in-chrome)
+  * [In Firefox](#in-firefox)
+  * Through the desktop app
+    * [By editing the settings file](#by-editing-the-settings-file)
+    * [Via settings menu (BetterDiscord only)](#via-settings-menu-betterdiscord-only)
 * [How to get a Bot Token](#how-to-get-a-bot-token)
 * [How to get Server IDs and Server Channel IDs](#how-to-get-a-server-id-or-a-server-channel-id)
 * [How to get a Direct Message Channel ID](#how-to-get-a-direct-message-channel-id)
@@ -16,17 +21,17 @@ To reset a bot token, click on "[Regenerate](#how-to-get-a-bot-token)".
 
 ### How to get a User Token
 
-**Caution**: [Automating user accounts violates Discord's terms of service](https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-) and may result in account termination. Use at your own risk.
+**Caution:** [Automating user accounts violates Discord's terms of service](https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-) and may result in account termination. Use at your own risk.
 
 #### Through your web browser
 
-Prerequisite step: Navigate to discord.com and login.
+Prerequisite step: Navigate to [discord.com](https://discord.com) and login.
 
 ##### In Chrome
 
 ###### Using the network monitor
 
-1. <img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (or <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview) tools will display.
+1. <img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>⌥</kbd>+<kbd>⌘</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview) tools will display.
 
 <br clear="right" />
 <br />
@@ -63,17 +68,17 @@ Prerequisite step: Navigate to discord.com and login.
 
 ###### Using the storage inspector
 
-1. <img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (or <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview/) will display.
+1. <img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>⌥</kbd>+<kbd>⌘</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview/) will display.
 
 <br clear="right" />
 <br />
 
-2. <img width="500" align="right" src="https://i.imgur.com/biAUIop.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>). Chrome will enter [Device Mode](https://developer.chrome.com/docs/devtools/device-mode/), and the webpage will display as if on a mobile device.
+2. <img width="500" align="right" src="https://i.imgur.com/biAUIop.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>). Chrome will enter [Device Mode](https://developer.chrome.com/docs/devtools/device-mode/), and the webpage will display as if on a mobile device.
 
 <br clear="right" />
 <br />
 
-3. <img width="500" align="right" src="https://i.imgur.com/oUDRZoy.png" />If necessary, click the `>>` at the right end of the tab bar, and click `Application`. The [application panel](https://developer.chrome.com/docs/devtools/overview/#application) will display.
+3. <img width="500" align="right" src="https://i.imgur.com/oUDRZoy.png" />If necessary, click the `»` at the right end of the tab bar, and click `Application`. The [application panel](https://developer.chrome.com/docs/devtools/overview/#application) will display.
 
 <br clear="right" />
 <br />
@@ -88,12 +93,12 @@ Prerequisite step: Navigate to discord.com and login.
 <br clear="right" />
 <br />
 
-6. <img width="500" align="right" src="https://i.imgur.com/caj3lQq.png" />Click the entry `token`. (Note: if the token doesn't display, try refreshing by pressing <kbd>F5</kbd>.)
+6. <img width="500" align="right" src="https://i.imgur.com/caj3lQq.png" />Click the `token` entry. (Note: if the token doesn't display, try refreshing by pressing <kbd>F5</kbd> or <kbd>⌘</kbd>+<kbd>R</kbd> on macOS)
 
 <br clear="right" />
 <br />
 
-7. <img width="500" align="right" src="https://i.imgur.com/SwWFIH4.png" />Click the text box at the bottom, press <kbd>Ctrl</kbd>+<kbd>A</kbd> (or <kbd>⌘</kbd>+<kbd>A</kbd> on macOS) then <kbd>Ctrl</kbd>+<kbd>C</kbd> (or <kbd>⌘</kbd>+<kbd>C</kbd> on macOS) to copy the value to your clipboard.
+7. <img width="500" align="right" src="https://i.imgur.com/SwWFIH4.png" />Click the text box at the bottom, press <kbd>Ctrl</kbd>+<kbd>A</kbd> (<kbd>⌘</kbd>+<kbd>A</kbd> on macOS) then <kbd>Ctrl</kbd>+<kbd>C</kbd> (<kbd>⌘</kbd>+<kbd>C</kbd> on macOS) to copy the value to your clipboard.
 
 <br clear="right" />
 <br />
@@ -102,7 +107,7 @@ Prerequisite step: Navigate to discord.com and login.
 
 ###### Using the network monitor
 
-1. <img width="500" align="right" src="https://i.imgur.com/O34nwdG.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> (or <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>E</kbd> on macOS). Firefox’s [web developer tools](https://firefox-source-docs.mozilla.org/devtools-user/) will display at the bottom of the window, and the [network monitor](https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/) will display.
+1. <img width="500" align="right" src="https://i.imgur.com/O34nwdG.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> (<kbd>⌥</kbd>+<kbd>⌘</kbd>+<kbd>E</kbd> on macOS). Firefox’s [web developer tools](https://firefox-source-docs.mozilla.org/devtools-user/) will display at the bottom of the window, and the [network monitor](https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/) will display.
 
 <br clear="right" />
 <br />
@@ -144,7 +149,7 @@ Prerequisite step: Navigate to discord.com and login.
 <br clear="right" />
 <br />
 
-2. <img width="500" align="right" src="https://i.imgur.com/TGcbB7f.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (or <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>M</kbd> on macOS). Firefox will toggle [responsive design mode](https://firefox-source-docs.mozilla.org/devtools-user/responsive_design_mode/), and the web page will display as if on a mobile device. (Note: Discord may steal focus and respond to the command by toggling mute. If this happens, return focus to Firefox’s web developer tools by clicking somewhere in it, then try the command again.)
+2. <img width="500" align="right" src="https://i.imgur.com/TGcbB7f.png" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> (<kbd>⌥</kbd>+<kbd>⌘</kbd>+<kbd>M</kbd> on macOS). Firefox will toggle [responsive design mode](https://firefox-source-docs.mozilla.org/devtools-user/responsive_design_mode/), and the web page will display as if on a mobile device. (Note: Discord may steal focus and respond to the command by toggling mute. If this happens, return focus to Firefox’s web developer tools by clicking somewhere in it, then try the command again.)
 
 <br clear="right" />
 <br />
@@ -182,7 +187,7 @@ Prerequisite step: Navigate to discord.com and login.
 
 2. Open Discord's settings file in your preferred text editor. See the following table for help finding it:
 
-    | OS      | Stable                                                | Canary                                                      | Public Test Beta                                         |
+    | OS      | Stable                                                | Canary                                                      | Public Test Build (PTB)                                         |
     |---------|-------------------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------|
     | Windows | `%APPDATA%\discord\settings.json`                     | `%APPDATA%\discordcanary\settings.json`                     | `%APPDATA%\discordptb\settings.json`                     |
     | macOS   | `~/Library/Application Support/discord/settings.json` | `~/Library/Application Support/discordcanary/settings.json` | `~/Library/Application Support/discordptb/settings.json` |
@@ -190,7 +195,7 @@ Prerequisite step: Navigate to discord.com and login.
 
     If you use BetterDiscord, use the following table instead:
 
-    | OS      | Stable                                                                  | Canary                                                                  | Public Test Beta                                                     |
+    | OS      | Stable                                                                  | Canary                                                                  | Public Test Build (PTB)                                                     |
     |---------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|----------------------------------------------------------------------|
     | Windows | `%APPDATA%\BetterDiscord\data\stable\settings.json`                     | `%APPDATA%\BetterDiscord\data\canary\settings.json`                     | `%APPDATA%\BetterDiscord\data\ptb\settings.json`                     |
     | macOS   | `~/Library/Application Support/BetterDiscord/data/stable/settings.json` | `~/Library/Application Support/BetterDiscord/data/canary/settings.json` | `~/Library/Application Support/BetterDiscord/data/ptb/settings.json` |
@@ -249,15 +254,7 @@ Prerequisite step: Navigate to discord.com and login.
 **4.** Right click on the desired server or channel and click Copy ID  
 
 ### How to get a Direct Message Channel ID
-**1.** Open the desired direct message channel  
-**2.** Press **Ctrl+Shift+I** (⌥⌘I on macOS) on Discord to show developer tools  
-**3.** Navigate to the `Console` tab  
-**4.** Type `window.location.href` and press Enter  
-**5.** Copy the first long sequence of numbers inside the URL 
 
-> E.g. in https꞉//discord.com/channels/@me/**84289740160**, you should copy **84289740160**
-
-**Alternatively, you can also:**  
 **1.** Click the three dots next to any message in the channel you want to export.  
 **2.** Paste the link into a text editor.  
 **3.** Copy the text in the highlighted part of the link.  
@@ -265,3 +262,12 @@ Prerequisite step: Navigate to discord.com and login.
 > E.g. in https꞉//discord.com/channels/@me/**189716987098470**/0985709387059874, you should copy **189716987098470**
 
 Make sure you're not copying the user's ID.
+
+**Alternatively, you can also:**  
+**1.** Open the desired direct message channel  
+**2.** Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>⌥</kbd>+<kbd>⌘</kbd>+<kbd>I</kbd> on macOS) on Discord to show developer tools  
+**3.** Navigate to the `Console` tab  
+**4.** Type `window.location.href` and press Enter  
+**5.** Copy the first long sequence of numbers inside the URL 
+
+> E.g. in https꞉//discord.com/channels/@me/**84289740160**, you should copy **84289740160**
